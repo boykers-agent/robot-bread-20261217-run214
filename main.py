@@ -9,7 +9,7 @@ import os
 import struct
 import zlib
 
-W = H = 1024
+W = H = 1024  # gate: exactly 1024x1024, PNG <= 1 MiB
 buf = bytearray(W * H * 3)
 
 
